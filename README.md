@@ -2,6 +2,8 @@
 
 MCP-Server für die amtlichen Pflanzenschutzmittel-Zulassungsdaten in Deutschland ([PSM-API des BVL](https://psm-api.bvl.bund.de/)). Kein API-Key nötig, nur lesend. Inoffiziell, nicht vom BVL.
 
+![Beispiel: Die Frage „Was darf ich in Äpfeln gegen Blattläuse einsetzen?“ wird über das Tool search_anwendungen mit 932 zugelassenen Anwendungen beantwortet.](docs/nutzung.png)
+
 ## Anwendungsfälle
 
 Fragen in normaler Sprache an den KI-Assistenten:
