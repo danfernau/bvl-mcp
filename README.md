@@ -2,8 +2,6 @@
 
 MCP-Server für die amtlichen Pflanzenschutzmittel-Zulassungsdaten in Deutschland ([PSM-API des BVL](https://psm-api.bvl.bund.de/)). Kein API-Key nötig, nur lesend. Inoffiziell, nicht vom BVL.
 
-![Beispiel: Die Frage „Was darf ich in Äpfeln gegen Blattläuse einsetzen?“ wird über das Tool search_anwendungen mit 932 zugelassenen Anwendungen beantwortet.](docs/nutzung.png)
-
 ![BVL PSM-API → bvl-psm-mcp → KI-Assistent → Beispiele](assets/ablauf.svg)
 
 <sub>ChatGPT, Claude und Microsoft 365 Copilot sind Marken ihrer Inhaber. Logos: [Lobe Icons](https://github.com/lobehub/lobe-icons) (MIT).</sub>
