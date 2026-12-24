@@ -1,0 +1,38 @@
+{
+  "name": "bvl-psm-mcp",
+  "version": "0.1.0",
+  "description": "MCP-Server für die Pflanzenschutzmittel-Zulassungsdaten (PSM-API) des BVL",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danfernau/bvl-mcp.git"
+  },
+  "type": "module",
+  "bin": {
+    "bvl-psm-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:live": "BVL_LIVE=1 vitest run test/live.test.ts",
+    "generate:schema": "node scripts/generate-schema.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
