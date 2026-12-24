@@ -2,7 +2,23 @@
   "name": "bvl-psm-mcp",
   "version": "0.1.0",
   "description": "MCP-Server für die Pflanzenschutzmittel-Zulassungsdaten (PSM-API) des BVL",
-  "private": true,
+  "author": "Daniel Fernau (https://github.com/danfernau)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "bvl",
+    "pflanzenschutz",
+    "pflanzenschutzmittel",
+    "psm",
+    "agriculture",
+    "germany",
+    "open-data"
+  ],
+  "homepage": "https://github.com/danfernau/bvl-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/danfernau/bvl-mcp/issues"
+  },
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -23,7 +39,8 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:live": "BVL_LIVE=1 vitest run test/live.test.ts",
-    "generate:schema": "node scripts/generate-schema.mjs"
+    "generate:schema": "node scripts/generate-schema.mjs",
+    "prepublishOnly": "pnpm typecheck && pnpm test && pnpm build"
   },
   "dependencies": {
     "@modelcontextprotocol/server": "^2.6.0",
@@ -34,5 +51,6 @@
     "@types/node": "^24.19.5",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2"
-  }
+  },
+  "packageManager": "pnpm@12.16.1"
 }

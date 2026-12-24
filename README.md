@@ -21,18 +21,16 @@ Der Server liest nur. Er ersetzt weder Pflanzenschutzberatung noch Gebrauchsanle
 
 ## Setup
 
-Node ≥ 22.13, pnpm.
+Node ≥ 22.13.
 
 ```sh
-git clone https://github.com/danfernau/bvl-mcp.git && cd bvl-mcp
-pnpm install && pnpm build
-claude mcp add bvl-psm -- node "$PWD/dist/index.js"
+claude mcp add bvl-psm -- npx -y bvl-psm-mcp
 ```
 
 Claude Desktop & andere Clients:
 
 ```json
-{ "mcpServers": { "bvl-psm": { "command": "node", "args": ["/absoluter/pfad/dist/index.js"] } } }
+{ "mcpServers": { "bvl-psm": { "command": "npx", "args": ["-y", "bvl-psm-mcp"] } } }
 ```
 
 ## Tools
@@ -62,6 +60,8 @@ Cache: `~/.cache/bvl-psm-mcp`, änderbar per `BVL_CACHE_DIR`.
 ## Entwicklung
 
 ```sh
+git clone https://github.com/danfernau/bvl-mcp.git && cd bvl-mcp
+pnpm install && pnpm build
 pnpm test             # offline
 pnpm test:live        # gegen echte BVL-Daten
 pnpm typecheck
@@ -74,9 +74,17 @@ node scripts/call.mjs search_anwendungen '{"kultur":"Apfel","schadorganismus":"B
 - Bei Veröffentlichung der Daten ist die Quelle anzugeben (Feld `quelle` in jeder Antwort).
 - Maßgeblich sind Gebrauchsanleitung und BVL-Bekanntmachungen. Notfallzulassungen und kurzfristige Widerrufe können in den Monatsdaten fehlen.
 
+## Mitmachen
+
+[CONTRIBUTING](CONTRIBUTING.md) · [Sicherheit](SECURITY.md) · [Changelog](CHANGELOG.md)
+
+## Autor
+
+[Daniel Fernau](https://github.com/danfernau)
+
 ## Lizenz
 
-Code: [MIT](LICENSE).
+Code: [MIT](LICENSE), © 2026 Daniel Fernau.
 
 Die Daten fallen nicht unter die MIT-Lizenz. Für sie gelten die [Nutzungsbedingungen für die PSM-API](https://www.bvl.bund.de/SharedDocs/Downloads/04_Pflanzenschutzmittel/PSM_API_Nutzungsbedingungen.pdf?__blob=publicationFile&v=2) (Version 1.0, Stand 21.03.2024): Nutzung kommerziell und nichtkommerziell unentgeltlich möglich. Wer Daten für Dritte veröffentlicht, gibt gut sichtbar an:
 
