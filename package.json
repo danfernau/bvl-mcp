@@ -1,6 +1,7 @@
 {
   "name": "bvl-psm-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.danfernau/bvl-mcp",
   "description": "MCP-Server für die Pflanzenschutzmittel-Zulassungsdaten (PSM-API) des BVL",
   "author": "Daniel Fernau (https://github.com/danfernau)",
   "keywords": [

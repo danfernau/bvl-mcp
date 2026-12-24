@@ -33,7 +33,7 @@ const filter = {
 };
 
 export function erstelleServer(store: PsmStore, jetzt: () => Date = () => new Date()): McpServer {
-  const server = new McpServer({ name: 'bvl-psm', version: '0.1.0' }, { instructions: ANLEITUNG });
+  const server = new McpServer({ name: 'bvl-psm', version: '0.1.1' }, { instructions: ANLEITUNG });
 
   /** Führt eine Abfrage aus und ergänzt Quelle, Datenstand und ggf. Aktualitätswarnung. */
   async function antworte(abfrage: (a: Abfragen) => object) {
