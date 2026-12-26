@@ -1,5 +1,9 @@
 # Changelog
 
+## Unveröffentlicht
+
+Dockerfile, Glama-Eintrag (`glama.json`, Badge).
+
 ## 0.1.1
 
 Eintrag in der MCP-Registry (`mcpName`, `server.json`). Keine Funktionsänderung.

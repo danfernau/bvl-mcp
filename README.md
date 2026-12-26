@@ -1,5 +1,7 @@
 # <img src="assets/logo.svg" width="32" alt=""> BVL MCP (bvl-psm-mcp)
 
+[![bvl-mcp auf Glama](https://glama.ai/mcp/servers/danfernau/bvl-mcp/badges/score.svg)](https://glama.ai/mcp/servers/danfernau/bvl-mcp)
+
 MCP-Server für die amtlichen Pflanzenschutzmittel-Zulassungsdaten in Deutschland ([PSM-API des BVL](https://psm-api.bvl.bund.de/)). Kein API-Key nötig, nur lesend. Inoffiziell, nicht vom BVL.
 
 ![BVL PSM-API → bvl-psm-mcp → KI-Assistent → Beispiele](assets/ablauf.svg)
@@ -36,6 +38,17 @@ Claude Desktop & andere Clients:
 ```json
 { "mcpServers": { "bvl-psm": { "command": "npx", "args": ["-y", "bvl-psm-mcp"] } } }
 ```
+
+Docker (Volume hält den Datencache):
+
+```sh
+docker build -t bvl-psm-mcp https://github.com/danfernau/bvl-mcp.git
+claude mcp add bvl-psm -- docker run -i --rm -v bvl-psm-mcp:/data bvl-psm-mcp
+```
+
+### Online ansehen
+
+Im [Glama-Eintrag](https://glama.ai/mcp/servers/danfernau/bvl-mcp) lassen sich Tools und Qualitätsbewertung ansehen; mit dem [MCP Inspector](https://glama.ai/mcp/inspector) kann man MCP-Server online testen.
 
 ## Tools
 
