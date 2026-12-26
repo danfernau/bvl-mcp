@@ -2,6 +2,8 @@
 
 [![bvl-mcp auf Glama](https://glama.ai/mcp/servers/danfernau/bvl-mcp/badges/score.svg)](https://glama.ai/mcp/servers/danfernau/bvl-mcp)
 
+[![BVL MCP server](https://mcprush.com/badge/bvl-mcp/card.svg)](https://mcprush.com/to/bvl-mcp?ref=badge)
+
 MCP-Server für die amtlichen Pflanzenschutzmittel-Zulassungsdaten in Deutschland ([PSM-API des BVL](https://psm-api.bvl.bund.de/)). Kein API-Key nötig, nur lesend. Inoffiziell, nicht vom BVL.
 
 ![BVL PSM-API → bvl-psm-mcp → KI-Assistent → Beispiele](assets/ablauf.svg)
